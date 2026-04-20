@@ -1,0 +1,43 @@
+﻿# Obsidian - arquivos locais que não devem ir pro Git
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/appearance.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporários
+*.tmp
+*.bak
+~*
+
+# Editor
+.vscode/
+.idea/
+
+# === Claude Code - arquivos voláteis ===
+# Ignora caches, sessions e logs do Claude Code CLI
+.claude/sessions/
+.claude/cache/
+.claude/logs/
+.claude/*.log
+.claude/.credentials*
+.claude/auth*
+
+# Mantém skills e plugin config versionados (NÃO ignorar)
+# .claude/skills/        ← versionado
+# .claude/.claude-plugin/ ← versionado
+
+# === Claude Code - arquivos voláteis ===
+.claude/sessions/
+.claude/cache/
+.claude/logs/
+.claude/*.log
+.claude/.credentials*
+.claude/auth*
+
+# Material bruto (não versionar)
+raw/

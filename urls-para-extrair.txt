@@ -1,0 +1,10 @@
+# Lista de URLs para extração de transcripts
+# Linhas começando com # são comentários
+# Uma URL por linha
+# Use URLs completas: https://www.youtube.com/watch?v=...
+
+# Teste Fase 2: Vídeos educacionais com transcrições disponíveis
+https://www.youtube.com/watch?v=ZXsQAXx_ao0
+https://www.youtube.com/watch?v=9bZkp7q19f0
+https://www.youtube.com/watch?v=V-_O7gl7Wa8
+https://www.youtube.com/watch?v=dQw4w9WgXcQ
